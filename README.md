@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/25syedi16-oss/Leet-Code/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
 | [0705-design-hashset](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0705-design-hashset) |
@@ -29,6 +30,7 @@
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
 | [0705-design-hashset](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/25syedi16-oss/Leet-Code/tree/master/0771-jewels-and-stones) |
@@ -120,6 +122,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [1603-design-parking-system](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1603-design-parking-system) |
 ## Binary Search
 |  |
@@ -174,6 +177,7 @@
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [2094-finding-3-digit-even-numbers](https://github.com/25syedi16-oss/Leet-Code/tree/master/2094-finding-3-digit-even-numbers) |
 ## Trie
 |  |
@@ -199,8 +203,21 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
