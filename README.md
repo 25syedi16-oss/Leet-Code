@@ -15,6 +15,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1406-stone-game-iii](https://github.com/25syedi16-oss/Leet-Code/tree/master/1406-stone-game-iii) |
 | [1470-shuffle-the-array](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1470-shuffle-the-array) |
+| [1929-concatenation-of-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/1929-concatenation-of-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/25syedi16-oss/Leet-Code/tree/master/2094-finding-3-digit-even-numbers) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Hash Table
@@ -107,6 +108,7 @@
 | ------- |
 | [0415-add-strings](https://github.com/25syedi16-oss/Leet-Code/tree/master/0415-add-strings) |
 | [1603-design-parking-system](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1603-design-parking-system) |
+| [1929-concatenation-of-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/1929-concatenation-of-array) |
 ## Counting
 |  |
 | ------- |
