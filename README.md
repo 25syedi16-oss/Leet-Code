@@ -36,6 +36,7 @@
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/25syedi16-oss/Leet-Code/tree/master/0383-ransom-note) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
 | [0705-design-hashset](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/25syedi16-oss/Leet-Code/tree/master/0771-jewels-and-stones) |
@@ -71,6 +72,7 @@
 | [0125-valid-palindrome](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/25syedi16-oss/Leet-Code/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/25syedi16-oss/Leet-Code/tree/master/0383-ransom-note) |
 | [0415-add-strings](https://github.com/25syedi16-oss/Leet-Code/tree/master/0415-add-strings) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/25syedi16-oss/Leet-Code/tree/master/0520-detect-capital) |
@@ -129,6 +131,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/25syedi16-oss/Leet-Code/tree/master/0383-ransom-note) |
 | [1603-design-parking-system](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1603-design-parking-system) |
 ## Binary Search
 |  |
