@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/25syedi16-oss/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0463-island-perimeter](https://github.com/25syedi16-oss/Leet-Code/tree/master/0463-island-perimeter) |
@@ -24,6 +25,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
@@ -56,6 +58,7 @@
 | [0010-regular-expression-matching](https://github.com/25syedi16-oss/Leet-Code/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/25syedi16-oss/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0058-length-of-last-word) |
 | [0065-valid-number](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0125-valid-palindrome) |
@@ -167,6 +170,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
