@@ -11,6 +11,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/25syedi16-oss/Leet-Code/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/25syedi16-oss/Leet-Code/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/25syedi16-oss/Leet-Code/tree/master/0463-island-perimeter) |
@@ -238,6 +239,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/25syedi16-oss/Leet-Code/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/25syedi16-oss/Leet-Code/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/25syedi16-oss/Leet-Code/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
