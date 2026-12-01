@@ -21,6 +21,7 @@
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/25syedi16-oss/Leet-Code/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/25syedi16-oss/Leet-Code/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/25syedi16-oss/Leet-Code/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/25syedi16-oss/Leet-Code/tree/master/0463-island-perimeter) |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0029-divide-two-integers) |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/25syedi16-oss/Leet-Code/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Concurrency
 |  |
@@ -158,6 +160,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -172,6 +175,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/25syedi16-oss/Leet-Code/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/25syedi16-oss/Leet-Code/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1768-merge-strings-alternately) |
@@ -290,6 +294,7 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -298,4 +303,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/25syedi16-oss/Leet-Code/tree/master/0075-sort-colors) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
