@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/25syedi16-oss/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
@@ -27,6 +28,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
@@ -220,4 +222,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
