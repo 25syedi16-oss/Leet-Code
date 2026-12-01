@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/25syedi16-oss/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/25syedi16-oss/Leet-Code/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -100,6 +101,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0225-implement-stack-using-queues) |
 ## Bit Manipulation
 |  |
@@ -154,6 +156,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/25syedi16-oss/Leet-Code/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/25syedi16-oss/Leet-Code/tree/master/0344-reverse-string) |
@@ -180,6 +183,7 @@
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/25syedi16-oss/Leet-Code/tree/master/0010-regular-expression-matching) |
+| [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0509-fibonacci-number) |
 | [1406-stone-game-iii](https://github.com/25syedi16-oss/Leet-Code/tree/master/1406-stone-game-iii) |
 ## Memoization
@@ -264,4 +268,8 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0011-container-with-most-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
