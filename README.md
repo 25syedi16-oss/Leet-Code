@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/25syedi16-oss/Leet-Code/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
@@ -150,6 +151,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/25syedi16-oss/Leet-Code/tree/master/0344-reverse-string) |
@@ -255,4 +257,8 @@
 | [0560-subarray-sum-equals-k](https://github.com/25syedi16-oss/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/25syedi16-oss/Leet-Code/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
