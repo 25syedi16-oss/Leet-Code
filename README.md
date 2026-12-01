@@ -44,6 +44,7 @@
 | [0049-group-anagrams](https://github.com/25syedi16-oss/Leet-Code/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/25syedi16-oss/Leet-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/25syedi16-oss/Leet-Code/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/25syedi16-oss/Leet-Code/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/25syedi16-oss/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/25syedi16-oss/Leet-Code/tree/master/0242-valid-anagram) |
@@ -66,6 +67,7 @@
 | [0007-reverse-integer](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0029-divide-two-integers) |
+| [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
 | [0415-add-strings](https://github.com/25syedi16-oss/Leet-Code/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0509-fibonacci-number) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -164,6 +166,7 @@
 | [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/25syedi16-oss/Leet-Code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/25syedi16-oss/Leet-Code/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/25syedi16-oss/Leet-Code/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/0977-squares-of-a-sorted-array) |
@@ -278,4 +281,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/25syedi16-oss/Leet-Code/tree/master/0042-trapping-rain-water) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
