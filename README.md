@@ -16,6 +16,7 @@
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/25syedi16-oss/Leet-Code/tree/master/0463-island-perimeter) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
+| [0560-subarray-sum-equals-k](https://github.com/25syedi16-oss/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0705-design-hashset) |
 | [0724-find-pivot-index](https://github.com/25syedi16-oss/Leet-Code/tree/master/0724-find-pivot-index) |
 | [1002-find-common-characters](https://github.com/25syedi16-oss/Leet-Code/tree/master/1002-find-common-characters) |
@@ -40,6 +41,7 @@
 | [0347-top-k-frequent-elements](https://github.com/25syedi16-oss/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/25syedi16-oss/Leet-Code/tree/master/0383-ransom-note) |
 | [0500-keyboard-row](https://github.com/25syedi16-oss/Leet-Code/tree/master/0500-keyboard-row) |
+| [0560-subarray-sum-equals-k](https://github.com/25syedi16-oss/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/25syedi16-oss/30daysLeetCodePrograms/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/25syedi16-oss/Leet-Code/tree/master/0771-jewels-and-stones) |
 | [1002-find-common-characters](https://github.com/25syedi16-oss/Leet-Code/tree/master/1002-find-common-characters) |
@@ -241,6 +243,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/25syedi16-oss/Leet-Code/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/25syedi16-oss/Leet-Code/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/25syedi16-oss/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/25syedi16-oss/Leet-Code/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/25syedi16-oss/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
