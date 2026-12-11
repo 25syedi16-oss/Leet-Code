@@ -307,4 +307,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/25syedi16-oss/Leet-Code/tree/master/0287-find-the-duplicate-number) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/25syedi16-oss/Leet-Code/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
